@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){int a[]={170,45,75,90,802,24,2,66},n=8;for(int e=1;e<=1000;e*=10){int c[10]={0},o[8];for(int i=0;i<n;i++)c[(a[i]/e)%10]++;for(int i=1;i<10;i++)c[i]+=c[i-1];for(int i=n-1;i>=0;i--)o[--c[(a[i]/e)%10]]=a[i];for(int i=0;i<n;i++)a[i]=o[i];}for(int i=0;i<n;i++)printf("%d ",a[i]);return 0;}
