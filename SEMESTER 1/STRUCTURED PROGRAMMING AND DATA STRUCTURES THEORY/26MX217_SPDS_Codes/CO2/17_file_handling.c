@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){FILE *f=fopen("sample.txt","w");if(!f)return 1;fputs("File handling in C\n",f);fclose(f);f=fopen("sample.txt","r");if(!f)return 1;char line[100];while(fgets(line,sizeof line,f))printf("%s",line);fclose(f);return 0;}
