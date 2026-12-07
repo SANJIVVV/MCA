@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){int a[]={1,2,2,3,1,2},n=6;for(int i=0;i<n;i++){int seen=0;for(int k=0;k<i;k++)if(a[k]==a[i])seen=1;if(!seen){int c=0;for(int j=0;j<n;j++)if(a[j]==a[i])c++;printf("%d occurs %d times\n",a[i],c);}}return 0;}
