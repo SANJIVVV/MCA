@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){int a[]={2,4,6,8,10},key,l=0,r=4;scanf("%d",&key);while(l<=r){int m=l+(r-l)/2;if(a[m]==key){printf("Found at %d\n",m);return 0;}if(a[m]<key)l=m+1;else r=m-1;}puts("Not found");return 0;}
